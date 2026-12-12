@@ -1,5 +1,5 @@
-# Exp-4-Mux-Demux
-# Design and Verification of 2:1 Multiplexer and 1:2 Demultiplexer
+## Exp-4-Mux-Demux
+## Design and Verification of 2:1 Multiplexer and 1:2 Demultiplexer
 ## Aim
 To design and verify a 2:1 Multiplexer and a 1:2 Demultiplexer using Verilog HDL.
 ## Theory / Synopsis
@@ -16,9 +16,12 @@ Boolean Functions
 
 ## Design / RTL Program
 
+<img width="1600" height="900" alt="expt4 de" src="https://github.com/user-attachments/assets/5f2d08c6-b57d-4a74-ae6b-e9f3167517c2" />
+
 
 ## **Testbench Program
 
+<img width="1600" height="900" alt="expt4 de 1" src="https://github.com/user-attachments/assets/4097ee9f-2fcb-42af-b30e-53a570a6c091" />
 
 
 ## Truth Table
@@ -84,6 +87,7 @@ The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## Output
+<img width="1600" height="710" alt="expt 4 de output" src="https://github.com/user-attachments/assets/5cf865b9-dfe7-4a3a-aa70-5673782f0541" />
 
 
 ## Viva-Voce Questions
